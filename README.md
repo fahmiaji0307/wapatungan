@@ -1,0 +1,2 @@
+# wapatungan
+wa patungan
